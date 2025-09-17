@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OrderFood Assignment</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Arial', sans-serif;
+      line-height: 1.6;
+    }
+
+    /* Navbar */
+    .navbar {
+  background: #ff6f6f;
+  padding: 15px 50px;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar li {
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: black;
+  font-size: 16px;
+  letter-spacing: 1px;
+}
+
+.menu-icon {
+  font-size: 20px;
+  cursor: pointer;
+}
+
+
+    /* Hero Section */
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      padding: 50px;
+      background: linear-gradient(to right, #fff8b0, #ffb6c1);
+    }
+
+    .hero-text {
+      flex: 1;
+      padding: 20px;
+    }
+
+    .hero-text h1 {
+      font-size: 48px;
+      font-weight: bold;
+      margin-bottom: 20px;
+      color: black;
+    }
+
+    .hero-text p {
+      margin-bottom: 20px;
+      font-size: 18px;
+    }
+
+    .btn {
+      background: #f25c54;
+      color: white;
+      border: none;
+      padding: 12px 24px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .hero-img {
+      flex: 1;
+      text-align: right;
+    }
+
+    .hero-img img {
+      max-width: 100%;
+      border-radius: 10px;
+    }
+
+    /* Second Section */
+    .section-two {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      padding: 50px;
+      background: linear-gradient(to right, #fff8b0, #ffb6c1);
+    }
+
+    .image-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1px;
+      flex: 1;
+    }
+
+    .image-grid img {
+      width: 80%;
+      border-radius: 8px;
+    }
+
+    .text-box {
+      flex: 1;
+      padding: 30px;
+    }
+
+    .text-box .content {
+      background: #f25c54;
+      color: black;
+      padding: 30px;
+      border-radius: 8px;
+      max-width: 400px;
+    }
+
+    .text-box h2 {
+      font-size: 28px;
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+
+    .arrow-btn {
+      display: inline-block;
+      margin-top: 10px;
+      color: white;
+      font-size: 18px;
+      text-decoration: none;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .hero, .section-two {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .hero-img {
+        text-align: center;
+        margin-top: 20px;
+      }
+
+      .image-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .text-box {
+        margin-top: 20px;
+        text-align: center;
+        color: black;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+ <nav class="navbar">
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Order</a></li>
+      <li><a href="#">Food</a></li>
+      <li><a href="#">Restaurant</a></li>
+      <li><a href="#">Testimonials</a></li>
+      <li><a href="#">Contact Us</a></li>
+      <li class="menu-icon">☰</li>
+    </ul>
+  </nav>
+
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>LOREM IPSUM</h1>
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus id est
+        vitae dolor rhoncus tristique. Maecenas metus quam, rhoncus euismod
+        lorem in, sollicitudin viverra eros. Donec dictum luctus quam ut
+        tristique. Curabitur nec faucibus purus. Quisque congue sem nec justo
+        mollis, in tincidunt erat pretium. Sed pulvinar, massa ac porta viverra.
+      </p>
+      <button class="btn">Click Me</button>
+    </div>
+    <div class="hero-img">
+      <img src="E:\downloads\HTML CSS Assignment\pexels-robin-stickel-70497.jpg" alt="Burger and Fries">
+    </div>
+  </section>
+
+  <!-- Second Section -->
+  <section class="section-two" >
+    <div class="image-grid" style="display: flex; margin-right: -10px;>
+      <div style="display: flex;>
+        <div >
+          <img src="E:\downloads\HTML CSS Assignment\pexels-eva-bronzini-6141651.jpg" alt="Food 2" style="height: 220px; width: 300px; border-radius: 0px;">
+          <br><br>
+          <img src= "E:\downloads\HTML CSS Assignment\pexels-rachel-claire-6752433.jpg" alt="Food 4" style="height: 220px; width: 300px;border-radius: 0px;">
+        </div style="height: 470px;width: 250px;border-radius: 0px; ">
+        <img src="E:\downloads\HTML CSS Assignment\pexels-mister-mister-3434523.jpg" alt="Food 2" style="margin-left: 25px;height: 470px; width: 350px;border-radius: 0px;">
+      </div>
+      
+    </div>
+    <div class="text-box">
+      <div class="content">
+        <p>LOREM IPSUM</p>
+        <h1>LOREM IPSUM SET ADEMIR</h1>
+        <a href="#" class="arrow-btn" style="color:black;">Click ➜</a>
+
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
